@@ -1,6 +1,5 @@
 # HireSignal
 
-[![tests](https://github.com/PatnSuraj/hiresignal-repo/actions/workflows/tests.yml/badge.svg)](https://github.com/PatnSuraj/hiresignal-repo/actions/workflows/tests.yml) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 An AI job-search copilot that runs on your Mac. It finds jobs, decides which ones are worth your time using a model trained on your own choices, writes a tailored resume and cover letter for each, fills in the application form, and tracks every application through follow-ups. **You make the final call and click Submit.**
 
