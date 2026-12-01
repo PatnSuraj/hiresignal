@@ -1,0 +1,51 @@
+# Copy to private/profile.yaml and replace with your own answers.
+first_name: Alex
+last_name: Rivera
+full_name: Alex Rivera
+preferred_name: Alex
+email: alex@example.com
+phone: 902-555-0100
+address_line1: 100 Example St
+city: Halifax
+province: Nova Scotia
+province_code: NS
+postal_code: B3H 0A0
+country: Canada
+linkedin: https://www.linkedin.com/in/example
+github: https://github.com/example
+portfolio: https://example.github.io/
+authorized_to_work_canada: 'Yes'
+requires_sponsorship: 'No'
+citizenship_status: Permanent Resident of Canada
+background_check: 'Yes'
+security_clearance: None currently held. Willing to apply for one.
+current_location: Halifax, Nova Scotia
+willing_to_relocate: Open to on-site roles anywhere in Nova Scotia
+willing_to_travel: 'Yes'
+commute: Halifax Transit (bus). No car.
+drivers_licence: Yes, Nova Scotia N (graduated) licence, clean driving record
+earliest_start: Late December 2026
+notice_period: 3 weeks
+salary_expectation: $75,000–$85,000 CAD, negotiable depending on the role
+salary_number: 80000
+years_experience: '4'
+current_title: Senior Software Developer
+current_employer: Example Corp
+highest_education: Bachelor's degree
+degree: Bachelor of Computer Science (Co-op)
+school: Example University
+graduation_year: '2023'
+languages: 'English: professional proficiency (speaking, listening, reading, writing)'
+references:
+- name: Jordan Lee
+  title: Engineering Manager, Example Corp
+  email: jordan@example.com
+  phone: 902-555-0101
+gender: Prefer not to say
+indigenous: 'No'
+disability: 'No'
+ethnicity: Prefer not to say
+visible_minority: Prefer not to say
+extra_answers:
+  Why are you interested in this role?: Write a short default answer here; HireSignal
+    uses it when a form asks this question.

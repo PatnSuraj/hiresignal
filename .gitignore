@@ -1,0 +1,14 @@
+private/
+data/raw/
+data/jobs.json
+data/tracker_import.json
+models/preference_model.joblib
+out/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+private_start/
+models/fake_job_postings.csv.gz
+.DS_Store

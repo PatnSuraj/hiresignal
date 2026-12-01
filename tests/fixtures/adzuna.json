@@ -1,0 +1,7 @@
+{"count": 2, "results": [
+ {"id": "4501", "title": "<strong>Software</strong> Developer", "description": "We are hiring a software developer in Halifax to build Python and React applications on AWS…",
+  "company": {"display_name": "Harbour Analytics Inc."}, "location": {"display_name": "Halifax, Nova Scotia", "area": ["Canada", "Nova Scotia", "Halifax"]},
+  "redirect_url": "https://www.adzuna.ca/land/ad/4501?se=x", "created": "2026-11-29T14:00:00Z", "salary_min": 75000, "salary_max": 90000, "salary_is_predicted": "0", "contract_time": "full_time"},
+ {"id": "4502", "title": "Machine Learning Engineer (Remote)", "description": "Remote within Canada. Train and deploy ML models with Python, scikit-learn and SageMaker…",
+  "company": {"display_name": "Northwind AI"}, "location": {"display_name": "Canada", "area": ["Canada"]},
+  "redirect_url": "https://www.adzuna.ca/land/ad/4502?se=y", "created": "2026-11-28T09:00:00Z", "salary_min": 95000, "salary_max": 95000, "salary_is_predicted": "1"}]}

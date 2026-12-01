@@ -1,0 +1,23 @@
+<!doctype html><html><head><title>Apply - Software Developer</title></head><body>
+<h1>Software Developer, ExampleCo</h1>
+<form onsubmit="return false">
+  <label for="fn">First Name *</label><input id="fn" name="first_name" required>
+  <label for="ln">Last Name *</label><input id="ln" name="last_name" required>
+  <label for="em">Email *</label><input id="em" type="email" name="email" required>
+  <label for="ph">Phone</label><input id="ph" name="phone">
+  <label for="li">LinkedIn Profile</label><input id="li" name="urls[LinkedIn]">
+  <label for="cv">Resume/CV *</label><input id="cv" type="file" name="resume">
+  <label for="cl">Cover Letter</label><input id="cl" type="file" name="cover_letter">
+  <fieldset><legend>Are you legally authorized to work in Canada? *</legend>
+    <label><input type="radio" name="auth" value="1"> Yes</label><label><input type="radio" name="auth" value="0"> No</label></fieldset>
+  <fieldset><legend>Will you now or in the future require visa sponsorship?</legend>
+    <label><input type="radio" name="spons" value="1"> Yes</label><label><input type="radio" name="spons" value="0"> No</label></fieldset>
+  <label for="sal">What are your salary expectations?</label><input id="sal" name="salary">
+  <label for="hear">How did you hear about us?</label><select id="hear" name="hear"><option>Select...</option><option>LinkedIn</option><option>Company website</option><option>Referral</option></select>
+  <label for="edu">Highest level of education</label><select id="edu"><option></option><option>High school</option><option>Bachelor's Degree</option><option>Master's Degree</option></select>
+  <label for="why">Why do you want to work at ExampleCo?</label><textarea id="why" required></textarea>
+  <label for="gen">Gender (voluntary)</label><select id="gen"><option></option><option>Female</option><option>Male</option><option>Prefer not to say</option></select>
+  <label for="vm">Do you identify as a member of a visible minority?</label><select id="vm"><option></option><option>Yes</option><option>No</option><option>Prefer not to say</option></select>
+  <label><input type="checkbox" id="terms"> I agree to the privacy policy</label>
+  <button type="submit">Submit Application</button>
+</form></body></html>

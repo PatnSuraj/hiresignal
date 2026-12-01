@@ -1,0 +1,121 @@
+# Copy to private/master_resume.yaml and replace with your own facts.
+# HireSignal only selects, orders and rewords what is in this file.
+name: Alex Rivera
+display_name: ALEX RIVERA
+headline: Software Developer | Full-Stack, Cloud & Data Systems
+contact:
+  location: Halifax, NS, Canada
+  phone: 902-555-0100
+  email: alex@example.com
+  linkedin: https://www.linkedin.com/in/example
+  github: https://github.com/example
+years_experience: 4
+summary: Software Developer with around 4 years of experience in backend development, cloud infrastructure and full-stack
+  engineering (Python, Java, JavaScript/TypeScript, REST APIs). Led the end-to-end delivery of a bilingual e-health platform
+  used across 500+ patient records, improving user engagement by 60% and cutting production defects by 80% through CI/CD automation.
+  Hands-on with distributed cloud systems (AWS, serverless) and machine learning. AWS Certified Solutions Architect – Associate
+  and AWS Certified Machine Learning Engineer – Associate.
+skills:
+  Languages:
+  - Python
+  - JavaScript
+  - TypeScript
+  - Java
+  - SQL
+  - PHP
+  Frontend:
+  - React
+  - React Native
+  - HTML5
+  - CSS3
+  - Bootstrap
+  - Accessibility Testing
+  - Figma
+  Backend and APIs:
+  - Node.js
+  - Express
+  - Flask
+  - .NET Core
+  - ColdFusion
+  - RESTful API Design
+  - ETL Pipelines
+  Cloud and DevOps:
+  - AWS (Lambda
+  - S3
+  - API Gateway
+  - DynamoDB
+  - EC2)
+  - Firebase
+  - Docker
+  - CI/CD
+  - Azure
+  - GCP
+  Databases:
+  - PostgreSQL
+  - MySQL
+  - MS SQL
+  - DynamoDB
+  Data and Machine Learning:
+  - Pandas
+  - NumPy
+  - Scikit-learn
+  - Regression
+  - Classification
+  - Feature Engineering
+  - Model Evaluation
+  - EDA
+  - Matplotlib
+  - Seaborn
+  Practices and Tools:
+  - System Design
+  - Agile/Scrum
+  - Code Review
+  - Git
+  - GitHub
+  - GitLab
+  - Linux
+  - Jira
+  - AI-Assisted Development Tools
+  - App Store Connect
+  - TestFlight
+experience:
+- title: Senior Software Developer
+  company: Example Health
+  location: Halifax, Canada
+  dates: 04/2024 – 08/2026
+  bullets:
+  - Led end-to-end delivery of a bilingual (English/French) e-health platform supporting clinical research across 500+ patient
+    records.
+  - Built and launched ABCs of Sleeping (Adults), a production mobile app, growing user engagement by 60%.
+  - Built and maintained the CI/CD and release pipeline, reducing production defects by 80%.
+  - Architected a real-time Firebase data-sync layer for the platform's mobile and web clients.
+  - Managed AWS EC2 and DynamoDB infrastructure for platform hosting and secure data storage.
+- title: Software Engineer
+  company: Example Energy
+  location: Dartmouth, Canada
+  dates: 09/2022 – 12/2022
+  bullets:
+  - Built enterprise microservices supporting $19M+ in annual business operations.
+  - Built high-throughput REST APIs on .NET Core and Azure for daily transaction processing.
+  - Re-architected the database schema, improving reporting accuracy and query performance.
+  - Automated data-validation workflows, cutting manual errors by 90%.
+  - Maintained 99%+ uptime on production cloud services while leading Agile sprint delivery.
+projects:
+- name: HireSignal — AI job-search copilot
+  tech: Python, scikit-learn, LLM APIs, Playwright
+  text: Trained a fake-job classifier on 15,948 postings (ROC-AUC 0.96 on companies unseen in training), built location-aware
+    job ranking, LLM resume tailoring with a fact-check against the master resume, and a human-approved form-filler.
+- name: Data Structures Library
+  tech: Python
+  text: Trie, LRU Cache, Min-Heap and Graph (BFS/DFS/Dijkstra) implemented from scratch with full unit test coverage and documented
+    time/space complexity.
+education:
+- degree: Bachelor of Computer Science (Co-op)
+  school: Dalhousie University, Halifax, NS
+  dates: Sep 2019 – Oct 2023
+  details: 'Focus areas: data structures and algorithms, databases, cloud computing, data analytics. Dean''s List, Sexton
+    Scholar.'
+certifications:
+- AWS Certified Machine Learning Engineer – Associate
+- AWS Certified Solutions Architect – Associate
+- AWS Certified Cloud Practitioner

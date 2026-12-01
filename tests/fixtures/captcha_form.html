@@ -1,0 +1,18 @@
+<!doctype html><html><body><h1>Apply: Data Analyst</h1><form id="f" onsubmit="return false">
+<label for="fn">First name *</label><input id="fn" required>
+<label for="ln">Last name *</label><input id="ln" required>
+<label for="em">Email *</label><input id="em" type="email" required>
+<label for="cv">Resume *</label><input id="cv" type="file" required>
+<iframe src="https://www.google.com/recaptcha/api2/anchor?k=test&size=normal" width="304" height="78" title="reCAPTCHA"></iframe>
+<textarea name="g-recaptcha-response" style="display:none"></textarea>
+<iframe src="https://www.google.com/recaptcha/api2/anchor?k=test&size=invisible" width="256" height="60" style="position:absolute;top:-500px"></iframe>
+<button type="button" id="sub">Submit application</button></form>
+<script>
+// Stands in for the person doing the verification a few seconds after the page opens
+setTimeout(()=>{document.querySelector('[name="g-recaptcha-response"]').value='03AFcWeA'+'x'.repeat(40)}, HUMAN_DELAY);
+document.getElementById('sub').onclick=()=>{
+  if(!document.querySelector('[name="g-recaptcha-response"]').value){alert('Please complete the CAPTCHA');return}
+  if(!document.getElementById('fn').value||!document.getElementById('cv').files.length)return;
+  document.body.innerHTML='<h1>Thanks for applying!</h1><p>Your application has been received.</p>';
+};
+</script></body></html>

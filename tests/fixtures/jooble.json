@@ -1,0 +1,5 @@
+{"totalCount": 2, "jobs": [
+ {"title": "Junior Data Analyst", "location": "Dartmouth, NS", "snippet": "&nbsp;...SQL, Power BI and <b>Python</b> to build reports for our engineering team...&nbsp;", "salary": "$55k - $65k",
+  "source": "careerbeacon.com", "type": "Full-time", "link": "https://ca.jooble.org/desc/123", "company": "Fleetway Engineering", "updated": "2026-11-29T00:00:00.0000000", "id": 123},
+ {"title": "Senior Software Engineer", "location": "Toronto, ON", "snippet": "8+ years of Java and Kubernetes...", "salary": "",
+  "source": "indeed.com", "type": "", "link": "https://ca.indeed.com/viewjob?jk=abc", "company": "BigBank", "updated": "2026-11-27T00:00:00.0000000", "id": 124}]}

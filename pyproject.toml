@@ -1,0 +1,31 @@
+[project]
+name = "hiresignal"
+version = "2.5.0"
+description = "AI job-search copilot: finds and ranks jobs, flags fake postings, tailors resumes, fills applications (you submit)."
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Anantha Suraj Patnaikuni"}]
+keywords = ["job search", "machine learning", "fake job detection", "resume tailoring", "playwright", "fastapi", "llm"]
+dependencies = ["pandas>=2.0", "numpy", "scipy", "scikit-learn>=1.3", "joblib", "pyyaml", "python-docx", "reportlab",
+                "playwright>=1.40", "keyring", "anthropic", "fastapi", "uvicorn", "python-multipart", "pdfplumber"]
+
+[project.urls]
+Repository = "https://github.com/PatnSuraj/hiresignal-repo"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+hiresignal = "hiresignal.cli:main"
+hiresignal-app = "hiresignal.web:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["hiresignal*"]
+
+[tool.setuptools.package-data]
+hiresignal = ["static/*"]

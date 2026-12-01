@@ -1,0 +1,28 @@
+<!doctype html><html><body><h1>Software Developer, Harbour Analytics</h1>
+<div id="app">
+<form id="s1" onsubmit="return false">
+  <label for="fn">First name *</label><input id="fn" required>
+  <label for="ln">Last name *</label><input id="ln" required>
+  <label for="em">Email *</label><input id="em" type="email" required>
+  <label for="ph">Phone</label><input id="ph">
+  <button type="button" id="next">Next</button>
+</form>
+</div>
+<script>
+document.getElementById('next').onclick=()=>{
+  for(const id of ['fn','ln','em']) if(!document.getElementById(id).value){alert('x');return}
+  document.getElementById('app').innerHTML=`<form id="s2" onsubmit="return false">
+   <label for="cv">Resume *</label><input id="cv" type="file" required>
+   <fieldset><legend>Are you legally authorized to work in Canada? *</legend><label><input type="radio" name="a" value="y" required> Yes</label><label><input type="radio" name="a" value="n"> No</label></fieldset>
+   <label for="why">Why are you interested in this role? *</label><textarea id="why" required></textarea>
+   QUESTION_PLACEHOLDER
+   <label><input type="checkbox" id="priv" required> I agree to the privacy policy *</label>
+   <button type="button" id="sub">Submit application</button></form>`;
+  document.getElementById('sub').onclick=()=>{
+    const f=document.getElementById('s2');
+    if(!document.getElementById('cv').files.length||!document.querySelector('input[name=a]:checked')||!document.getElementById('why').value||!document.getElementById('priv').checked){
+      if(!document.getElementById('err')){const p=document.createElement('p');p.id='err';p.textContent='Please complete all required fields';f.appendChild(p)}return}
+    document.body.innerHTML='<h1>Thank you for applying!</h1><p>We have received your application.</p>';
+  };
+};
+</script></body></html>

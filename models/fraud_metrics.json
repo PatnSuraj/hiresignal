@@ -1,0 +1,139 @@
+{
+  "split": "grouped by company (unseen companies in test)",
+  "rows_after_dedupe": 15948,
+  "fake_share": 0.0431,
+  "test_rows": 3189,
+  "threshold": 0.424,
+  "roc_auc": 0.9598,
+  "pr_auc": 0.7865,
+  "fake_precision": 0.6732,
+  "fake_recall": 0.7518,
+  "fake_f1": 0.7103,
+  "baseline_pr_auc_random": 0.043,
+  "top_terms": {
+    "fake": [
+      [
+        "link url",
+        3.839
+      ],
+      [
+        "using link",
+        3.499
+      ],
+      [
+        "apply using",
+        3.192
+      ],
+      [
+        "link",
+        2.634
+      ],
+      [
+        "accion",
+        2.534
+      ],
+      [
+        "data entry",
+        2.498
+      ],
+      [
+        "administrative",
+        2.161
+      ],
+      [
+        "url",
+        2.147
+      ],
+      [
+        "customer service",
+        2.032
+      ],
+      [
+        "line requirements",
+        1.999
+      ],
+      [
+        "offshore",
+        1.997
+      ],
+      [
+        "000",
+        1.995
+      ],
+      [
+        "earn",
+        1.975
+      ],
+      [
+        "service",
+        1.901
+      ],
+      [
+        "receptionist",
+        1.891
+      ]
+    ],
+    "real": [
+      [
+        "has_company_profile",
+        -2.78
+      ],
+      [
+        "log_desc_len",
+        -2.58
+      ],
+      [
+        "client",
+        -1.631
+      ],
+      [
+        "english",
+        -1.551
+      ],
+      [
+        "digital",
+        -1.336
+      ],
+      [
+        "web",
+        -1.297
+      ],
+      [
+        "50",
+        -1.225
+      ],
+      [
+        "based",
+        -1.158
+      ],
+      [
+        "php",
+        -1.146
+      ],
+      [
+        "software",
+        -1.129
+      ],
+      [
+        "plus",
+        -1.05
+      ],
+      [
+        "possess",
+        -1.039
+      ],
+      [
+        "closing",
+        -1.014
+      ],
+      [
+        "packages",
+        -0.996
+      ],
+      [
+        "interview",
+        -0.996
+      ]
+    ]
+  }
+}
